@@ -1,4 +1,5 @@
 import { StyleSheet } from "react-native";
+import colors from "../../theme/colors";
 
 const styles = StyleSheet.create({
   container: {
@@ -9,23 +10,23 @@ const styles = StyleSheet.create({
   test: {
     gap: 6,
     borderRadius: 12,
-    backgroundColor: "#e5e6e8",
+    backgroundColor: colors.whiteSmose,
     padding: 16,
   },
   pressed: {
     opacity: 0.7,
   },
   testName: {
-    color: "#1e3a75",
+    color: colors.lightGray,
     fontSize: 18,
     fontWeight: "700",
   },
   description: {
-    color: "#232323",
+    color: colors.darkGrey,
     fontSize: 14,
   },
   count: {
-    color: "#64748b",
+    color: colors.lightGray,
     fontSize: 14,
     fontWeight: "600",
   },
@@ -33,11 +34,11 @@ const styles = StyleSheet.create({
     marginTop: "auto",
     alignItems: "center",
     borderRadius: 10,
-    backgroundColor: "#1e3a75",
+    backgroundColor: colors.darkBlue,
     padding: 14,
   },
   footerText: {
-    color: "#ffff",
+    color: colors.white,
     fontSize: 16,
     fontWeight: "600",
   },

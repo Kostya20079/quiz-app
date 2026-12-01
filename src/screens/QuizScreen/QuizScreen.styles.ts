@@ -1,40 +1,54 @@
 import { StyleSheet } from "react-native";
+import colors from "../../theme/colors";
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    gap: 12,
+    gap: 16,
     padding: 20,
+    backgroundColor: colors.white,
   },
-  title: {
-    color: "#111827",
-    fontSize: 26,
-    fontWeight: "700",
+  header: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
   },
-  description: {
-    color: "#64748b",
-    fontSize: 16,
-    lineHeight: 23,
-  },
-  count: {
-    color: "#2563eb",
+  meta: {
+    color: colors.lightGray,
     fontSize: 15,
     fontWeight: "600",
   },
-  button: {
-    marginTop: 8,
-    alignItems: "center",
-    borderRadius: 10,
-    backgroundColor: "#2563eb",
-    padding: 14,
-  },
-  pressed: {
-    opacity: 0.75,
-  },
-  buttonText: {
-    color: "#ffffff",
+  timer: {
+    color: colors.darkBlue,
     fontSize: 16,
     fontWeight: "700",
+  },
+  title: {
+    color: colors.darkGrey,
+    fontSize: 22,
+    fontWeight: "700",
+  },
+  question: {
+    color: colors.darkGrey,
+    fontSize: 20,
+    fontWeight: "700",
+    lineHeight: 28,
+  },
+  answers: {
+    gap: 10,
+  },
+  answerButton: {
+    borderRadius: 10,
+    backgroundColor: colors.whiteSmose,
+    padding: 16,
+  },
+  answerText: {
+    color: colors.darkGrey,
+    fontSize: 16,
+    fontWeight: "600",
+  },
+  pressed: {
+    opacity: 0.7,
   },
 });
 

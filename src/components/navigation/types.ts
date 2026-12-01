@@ -5,6 +5,7 @@ import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 export type HomeStackParamList = {
   Home: undefined;
   Quiz: { testId: string };
+  Score: { testId: string; score: number; total: number };
 };
 
 export type RootDrawerParamList = {
